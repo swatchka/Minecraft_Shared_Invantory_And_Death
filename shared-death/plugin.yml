@@ -1,0 +1,14 @@
+name: SharedDeath
+version: '1.0.0'
+main: shareddeath.SharedDeathPlugin
+api-version: '26.4'
+description: When one player dies, all other online players die together.
+commands:
+  shareddeath:
+    description: Toggle or check shared death mode
+    usage: /shareddeath <on|off|status>
+    permission: shareddeath.admin
+permissions:
+  shareddeath.admin:
+    description: Manage shared death plugin
+    default: op

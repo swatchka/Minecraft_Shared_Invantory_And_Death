@@ -1,0 +1,8 @@
+name: RoomProject
+version: '0.1.0'
+main: room.RoomPlugin
+api-version: '26.4'
+commands:
+  room:
+    description: Manage QA test rooms
+    usage: /room chunk <name> | pos1 | pos2 | create <name> | trust <room> <online-player> | remove <room> | list

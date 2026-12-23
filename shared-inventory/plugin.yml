@@ -1,0 +1,14 @@
+name: SharedInventory
+version: '1.3.2'
+main: sharedinv.SharedInventoryPlugin
+api-version: '26.4'
+description: Shares player inventories in real time across all online survival/adventure players.
+commands:
+  sharedinv:
+    description: Toggle, clear, or check shared inventory mode
+    usage: /sharedinv <on|off|status|clear>
+    permission: sharedinv.admin
+permissions:
+  sharedinv.admin:
+    description: Manage shared inventory plugin
+    default: op

@@ -1,0 +1,22 @@
+# Bundled JDK and local Paper server runtime / world saves / logs / secrets
+jdk/
+server/
+backups/
+
+# Build outputs & binaries
+app/
+plugin/build/
+shared-death/build/
+shared-inventory/build/
+launcher/bin/
+launcher/obj/
+launcher/.dotnet_home/
+launcher/.nuget/
+
+# IDE & OS files
+.vs/
+.idea/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
